@@ -1,0 +1,12 @@
+{
+  "keyword": "workforce",
+  "agency": "",
+  "status": [
+    "posted",
+    "forecasted"
+  ],
+  "maxItems": 25,
+  "postedWithinDays": 30,
+  "enrichDetails": true,
+  "includeDescription": true
+}
