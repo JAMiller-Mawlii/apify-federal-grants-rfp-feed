@@ -1,5 +1,7 @@
 # Federal Grants & RFP Feed (Grants.gov)
 
+**Run it on Apify Store:** [Federal Grants & RFP Feed](https://apify.com/unbiased_merganser/apify-federal-grants-rfp-feed). Start a run in the browser, schedule it daily, or call it from the Apify API.
+
 Get live **US federal grant opportunities and forecasts** from Grants.gov as clean, normalized records. Filter by keyword, agency, status, and posting date, and export to JSON, CSV, Excel, or Google Sheets. No API key, no login, and no setup required.
 
 Built by **Mawlii Digital**. Questions or custom data requests: **J.A. Miller**, [contact@mawlii.com](mailto:contact@mawlii.com).
@@ -103,3 +105,8 @@ All data comes from Grants.gov, the official US federal grants portal, through i
 ## Support
 
 Found a missing field or want a custom feed? Contact **J.A. Miller** at [contact@mawlii.com](mailto:contact@mawlii.com).
+
+## Links
+
+- Apify Store: [https://apify.com/unbiased_merganser/apify-federal-grants-rfp-feed](https://apify.com/unbiased_merganser/apify-federal-grants-rfp-feed)
+- Support: J.A. Miller, Mawlii Digital, [contact@mawlii.com](mailto:contact@mawlii.com)
