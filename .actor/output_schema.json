@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Federal grant opportunities",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Grant opportunities",
+      "description": "Normalized federal grant opportunity records",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "Filters used, record count, and charging summary",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}

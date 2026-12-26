@@ -1,0 +1,73 @@
+{
+  "title": "Federal Grants & RFP Feed input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keyword": {
+      "title": "Keyword",
+      "type": "string",
+      "description": "Search term matched by Grants.gov against opportunity titles, numbers, and descriptions. Leave empty for all opportunities.",
+      "editor": "textfield",
+      "default": "",
+      "example": "workforce"
+    },
+    "agency": {
+      "title": "Agency",
+      "type": "string",
+      "description": "Agency code or name. Codes can be a department (HHS, NSF, DOE) or a sub-agency prefix (HHS-CDC). Names such as National Science Foundation are matched against the agency name.",
+      "editor": "textfield",
+      "default": "",
+      "example": "HHS"
+    },
+    "status": {
+      "title": "Status",
+      "type": "array",
+      "description": "Opportunity statuses to include. Defaults to posted and forecasted.",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "posted",
+          "forecasted",
+          "closed",
+          "archived"
+        ]
+      },
+      "default": [
+        "posted",
+        "forecasted"
+      ]
+    },
+    "maxItems": {
+      "title": "Maximum opportunities",
+      "type": "integer",
+      "description": "Maximum number of normalized grant records to return. You are charged per record returned.",
+      "editor": "number",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 5000
+    },
+    "postedWithinDays": {
+      "title": "Posted within days",
+      "type": "integer",
+      "description": "Only return opportunities posted within the last N days. Leave empty for no date limit.",
+      "editor": "number",
+      "minimum": 1,
+      "prefill": 30
+    },
+    "enrichDetails": {
+      "title": "Enrich with opportunity details",
+      "type": "boolean",
+      "description": "Fetch each opportunity's detail record to add award ceiling, award floor, category, funding instrument, eligibility, and descriptions. Turn off for faster, lighter runs with basic fields only.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "includeDescription": {
+      "title": "Include description",
+      "type": "boolean",
+      "description": "Include the opportunity description text (up to 4,000 characters).",
+      "editor": "checkbox",
+      "default": true
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "federal-grants-rfp-feed",
+  "title": "Federal Grants & RFP Feed (Grants.gov)",
+  "description": "Pull live US federal grant opportunities and forecasts from Grants.gov and get clean, normalized records with agency, category, dates, award ceiling and floor, and funding instrument. No API key needed.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-empty",
+    "generatedBy": "Grok Bot"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

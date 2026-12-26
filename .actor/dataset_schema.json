@@ -1,0 +1,93 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Grant opportunities",
+      "transformation": {
+        "fields": [
+          "opportunity_id",
+          "opportunity_number",
+          "title",
+          "agency",
+          "agency_code",
+          "top_agency",
+          "category",
+          "status",
+          "posted_date",
+          "close_date",
+          "award_ceiling",
+          "award_floor",
+          "estimated_total_funding",
+          "funding_instrument",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "opportunity_id": {
+            "label": "Grants.gov opportunity ID",
+            "format": "text"
+          },
+          "opportunity_number": {
+            "label": "Funding opportunity number",
+            "format": "text"
+          },
+          "title": {
+            "label": "Opportunity title",
+            "format": "text"
+          },
+          "agency": {
+            "label": "Awarding agency",
+            "format": "text"
+          },
+          "agency_code": {
+            "label": "Agency code",
+            "format": "text"
+          },
+          "top_agency": {
+            "label": "Parent department",
+            "format": "text"
+          },
+          "category": {
+            "label": "Funding category",
+            "format": "text"
+          },
+          "status": {
+            "label": "posted, forecasted, closed, or archived",
+            "format": "text"
+          },
+          "posted_date": {
+            "label": "Posted date (YYYY-MM-DD)",
+            "format": "text"
+          },
+          "close_date": {
+            "label": "Close date or estimated application due date (YYYY-MM-DD)",
+            "format": "text"
+          },
+          "award_ceiling": {
+            "label": "Maximum award amount in USD",
+            "format": "number"
+          },
+          "award_floor": {
+            "label": "Minimum award amount in USD",
+            "format": "number"
+          },
+          "estimated_total_funding": {
+            "label": "Estimated total program funding in USD",
+            "format": "number"
+          },
+          "funding_instrument": {
+            "label": "Grant, cooperative agreement, or other instrument",
+            "format": "text"
+          },
+          "url": {
+            "label": "Public Grants.gov detail page",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}
